@@ -3,6 +3,14 @@ Leaked GTA V Menu source code working for patch 1.50, leaked due to it being ext
 
 Version: 1.4.1
 
+## Building
+
+This is a Windows-only C++ project. To build it:
+
+1. Open `Spooki Ryd3rs.sln` in Visual Studio 2017. The project uses the v141 toolset and Windows 10 SDK 10.0.17763.0, so install those components if they are missing.
+2. Select the `Release` configuration and `x64` platform.
+3. Build the solution. MinHook is bundled under `C4V Base/MinHook`, so no extra dependencies are required.
+
 **What you can expect to find:**
 1. Terrible code, that is so pasted you will find the same functions, variable names, and statements repeated multiple times. 
 1. Clutter of code all in the main menu file.
